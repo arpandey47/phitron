@@ -84,7 +84,9 @@ gcc -Wall -Wextra -o main main.c
 | [C++ Module 5](c++/Module-5/readme.md) | String Class — structure, capacity/modifier methods, iterators, `getline()` + `cin.ignore()`, `stringstream` word splitting | ✓ | ✓ |
 | [C++ Module 6](c++/Module-6/readme.md) | More about Class and String — string constructors, `sort()`, range-based `for`, `reverse()`, word-reversal problem, member functions, copying dynamic objects | ✓ | ✓ |
 | [C++ Module 7](c++/Module-7/readme.md) | Array of Objects — read and print `arr[i].member`, running min/max with a sentinel, sorting with a custom `cmp` | ✓ | — |
+| [C++ Module 7.5](c++/Module-7.5/readme.md) | Extra Practice — even/odd counting, solving with a function, class + two-key comparison sort | ✓ | — |
 | [C++ Mid-Exam](c++/Mid-Exam/readme.md) | 5-problem contest set: sort twice, `sort_it()` returning a heap array, frequency sort with EOF input, best-student class, three-sum | ✓ | — |
+| [C++ Final-Exam](c++/Final-Exam/readme.md) | 5-problem contest set: replace X with `#`, word search, reverse sections, two multi-key sorts | ✓ | — |
 
 ### Extra Practice Sets
 
@@ -94,6 +96,7 @@ gcc -Wall -Wextra -o main main.c
 | [Module 11.5](<C/Module-11.5(Extra-Practice)/readme.md>) | Frequency Array and String Compare | ✓ |
 | [Module 14.5](<C/Module-14.5(extraPractice)/>) | Shape problems (P. Shape1, T. Shape2) | code only |
 | [Pattern-Printing](Pattern-Printing/readme.md) | 11 nested-loop patterns — square to diamond | ✓ |
+| [NewComers CP Sheet](NewComers-CP-Sheet/readme.md) | 22 beginner problems (A–W): I/O, data types, conditions, chars, first sorts | ✓ |
 
 ### Assignments, Exams and Weekly Practice
 
@@ -149,11 +152,15 @@ At the end of each note you will find:
 | C++ track — Module 5 (string class) | ✅ done |
 | C++ track — Module 6 (more about class and string) | ✅ done |
 | C++ track — Module 7 (array of objects) | ✅ done |
+| C++ track — Module 7.5 (extra practice: class, function, array) | ✅ done |
+| C++ track — Final Exam (Module 08) | ✅ done |
+| NewComers CP Sheet (22 beginner problems) | ✅ done |
 
-**Current stage:** finished C++ Module 07 (Array of objects) — the C track is complete
-through the final exam, and the C++ for DSA track has covered Modules 1–3, its Mid-Exam,
-practice day 3.5, and Modules 05–07. Next up: the week-2 practice day (Module 7.5) and
-Module 08 (Final Exam).
+**Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5
+and 7.5, the Mid-Exam and the Final Exam are all formatted, and the official schedule
+finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet (22 beginner
+problems, A–W). Next: revision passes and whatever comes after the course, per
+`Plan.md`.
 
 ---
 

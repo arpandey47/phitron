@@ -118,13 +118,13 @@ Legend:
 | Sun, Nov 29 | Module 06 | More about class and string | [c++/Module-6](c++/Module-6/) ✅ |
 | Mon, Nov 30 | Module 6.5 | week 01 practice day 01 | ⬜ no folder |
 | Tue, Dec 1 | Module 07 | Array of objects | [c++/Module-7](c++/Module-7/) ✅ |
-| Wed, Dec 2 | Module 7.5 | week 01 practice day 02 | ⬜ no folder |
-| Thu, Dec 3 | Module 08 | Final Exam | ⬜ no folder |
+| Wed, Dec 2 | Module 7.5 | week 01 practice day 02 | [c++/Module-7.5](c++/Module-7.5/) ✅ |
+| Thu, Dec 3 | Module 08 | Final Exam | [c++/Final-Exam](c++/Final-Exam/) ✅ |
 | Fri, Dec 4 | — | No Module | — |
 
-> Modules 05–07 have their folders; the remaining week-2 sessions (practice days 6.5, 7.5 and
-> Module 08 Final Exam) get folders as they happen. (Module 05 lives in `c++/Module-5`,
-> Module 06 in `c++/Module-6` — folder numbers match the official modules.)
+> All week-2 sessions now have folders except practice day 6.5 (no separate notes).
+> Folder numbers match the official modules (`c++/Module-5`, `c++/Module-6`,
+> `c++/Module-7`, `c++/Module-7.5`); the C++ Final Exam lives in `c++/Final-Exam`.
 
 ---
 
@@ -142,14 +142,16 @@ full mapping:
 | Module 20 — Final Exam | `Final-Exam` | " |
 | Module 3.5 — week 01 practice (C track) | `week-1(problem-solving)` | Oct 7 session |
 | Module 3.5 — week 01 practice day 02 (C++) | `c++/Module-3.5` | Nov 26 session, C++ track |
-| Module 6.5 + 7.5 — week 2 practice | `week-2(problem-solving)` | both days in one folder |
+| Module 6.5 + 7.5 — week 2 practice (C track) | `week-2(problem-solving)` | both days in one folder, Oct sessions |
+| Module 7.5 — week 02 practice (C++) | `c++/Module-7.5` | Dec 2 session, C++ track |
 | Module 10.5 / 11.5 / 14.5 — practice days | `Module-10.5-Practice`, `Module-11.5(Extra-Practice)`, `Module-14.5(extraPractice)` | same numbers, longer names |
 | Module 04 — Mid Term Exam (C++) | `c++/Mid-Exam` | C++ track, exam folder |
 | Module 05 — String Class (C++) | `c++/Module-5` | C++ track, folder number matches the official module |
 | Module 07 — Array of objects (C++) | `c++/Module-7` | C++ track, folder number matches the official module |
+| Module 08 — Final Exam (C++) | `c++/Final-Exam` | C++ track, exam folder |
 
 **Practice days with no folder — C track:** Module 2.5, 15.5, 18.5, 19.5.
-**C++ track:** Modules 2.5, 6.5, 7.5 (practice days) — those sessions produced no separate
+**C++ track:** Modules 2.5 and 6.5 (practice days) — those sessions produced no separate
 notes, so there is nothing to link.
 
 ---
@@ -160,6 +162,7 @@ notes, so there is nothing to link.
 | ------ | ---------- |
 | [Pattern-Printing](Pattern-Printing/) | 11 nested-loop patterns — extra practice around Module 13 |
 | [extraContest](C/extraContest/) | "Multiply Them!" — a contest problem outside the schedule |
+| [NewComers-CP-Sheet](NewComers-CP-Sheet/) | 22 beginner problems (A–W): I/O, data types, conditions, chars, sorting |
 | [Notes.excalidraw](Notes.excalidraw) | my handwritten diagram notes |
 
 ---
@@ -170,8 +173,8 @@ notes, so there is nothing to link.
 13, 14, 15, 17, 18, 19 have notes, and the assignments and exams (04, 08, 12, 16, 20) have
 solutions. Four practice days (2.5, 15.5, 18.5, 19.5) have no folder of their own.
 
-**Part 2 — C++ for DSA:** Modules 01–03, the Mid Term (04), Modules 05–06, practice day 3.5
-and Module 07 (Array of objects) are covered. Practice days 2.5, 6.5, 7.5 have no folder;
-Module 08 (Final Exam) is still ahead.
+**Part 2 — C++ for DSA:** complete — Modules 01–03, the Mid Term (04), Modules 05–07,
+practice days 3.5 and 7.5, and the Final Exam (08) all have folders. Practice days 2.5
+and 6.5 produced no separate notes.
 
 The index with topics per folder lives in [readme.md](readme.md).
