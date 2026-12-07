@@ -492,7 +492,7 @@ There are 3 main logical operators:
 | Operator | Name        |   |            |
 | -------- | ----------- | - | ---------- |
 | `&&`     | Logical AND |   |            |
-| `        |             | ` | Logical OR |
+| `||`     | Logical OR  |   |            |
 | `!`      | Logical NOT |   |            |
 
 ---
