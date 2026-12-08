@@ -15,7 +15,6 @@ Files:
 | File | Purpose |
 | ---- | ------- |
 | `A_…cpp` … `W_…cpp` | 22 files — one problem each: statement + my solution (block comments) |
-| `main` | prebuilt binary of problem A — what `input.txt` / `output.txt` record |
 | `input.txt` | problem A's sample input (`Ahmad`) |
 | `output.txt` | problem A's output (`Hello, Ahmad` — no trailing newline) |
 | `readme.md` | this index |
