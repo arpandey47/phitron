@@ -1,9 +1,11 @@
 # NewComers CP Sheet — Beginner Problem Set
 
-This folder holds my solutions for the **NewComers CP sheet** — 22 beginner competitive
-programming problems (`A`–`R`, `T`–`W`; `S` is not in this folder yet), solved on
-Dec 6–7. The sheet walks through the absolute basics: input/output, data types,
-conditions, `char` classification, simple math, and a first taste of sorting.
+This folder holds my solutions for **Sheet #1 (Data type – Conditions)** of the
+ICPC Assiut University Community "Newcomers Training" sheet — 24 beginner
+competitive programming problems (`A`–`R`, `T`–`W`, `X`, `Z`; `S` and `Y` are not
+in this folder yet), solved on Dec 6–8. The sheet walks through the absolute
+basics: input/output, data types, conditions, `char` classification, simple math,
+a first taste of sorting, interval intersection, and comparing huge powers.
 
 One problem per file, named `<letter>_<title>.cpp`. Every file keeps the same shape: a
 header block (what the file is), a statement block (what the problem asks), and my
@@ -14,7 +16,7 @@ Files:
 
 | File | Purpose |
 | ---- | ------- |
-| `A_…cpp` … `W_…cpp` | 22 files — one problem each: statement + my solution (block comments) |
+| `A_…cpp` … `Z_…cpp` | 24 files — one problem each: statement + my solution (block comments) |
 | `input.txt` | problem A's sample input (`Ahmad`) |
 | `output.txt` | problem A's output (`Hello, Ahmad` — no trailing newline) |
 | `readme.md` | this index |
@@ -29,7 +31,7 @@ g++ -std=c++17 -Wall -Wextra -pedantic V_Comparison.cpp -o run
 (`input.txt` holds problem A's input, so for other problems type the input yourself or
 point the redirect at your own file.)
 
-All 22 solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic` and run
+All 24 solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic` and run
 against the examples below — every output matches.
 
 ---
@@ -60,6 +62,8 @@ against the examples below — every output matches.
 | 20 | U. Float or int | split integer and fractional parts |
 | 21 | V. Comparison | branch on the operator char, then evaluate |
 | 22 | W. Mathematical Expression | sign **and** arithmetic must both match |
+| 23 | X. Two intervals | `max(l1, l2)` … `min(r1, r2)` intersection |
+| 24 | Z. Hard Compare | compare `B·log(A)` instead of `A^B` |
 
 ---
 
@@ -371,6 +375,47 @@ tighter than `||` so the logic worked without them, but GCC then warns
 
 ---
 
+# 23. X. Two intervals
+
+**Problem:** given `[l1, r1]` and `[l2, r2]`, print the common interval
+(`left right`), or `-1` if they do not overlap.
+
+**Example:** `1 15 5 27` → `5 15`; `2 5 6 12` → `-1`.
+
+**Idea:** the overlap starts at the later start and ends at the earlier end:
+`left = max(l1, l2)`, `right = min(r1, r2)`. If `left <= right` the interval
+`[left, right]` is the answer.
+
+**Watch out:** `left == right` is a single shared point and still counts — that
+is why the check is `<=`, not `<`. When `left > right` the intervals are
+disjoint and `-1` is printed.
+
+---
+
+# 24. Z. Hard Compare
+
+**Problem:** decide whether `A^B > C^D`, printing `YES` or `NO`
+(`A, C ≤ 10^7`, `B, D ≤ 10^12`).
+
+**Example:** `3 2 5 4` → `NO` (9 < 625); `5 2 4 2` → `YES` (25 > 16);
+`5 2 5 2` → `NO` (equal).
+
+**Idea — work with logarithms, not powers:** `A^B` is far too large to store, but
+`log` is increasing, so
+
+```text
+A^B > C^D   <=>   B * log(A) > D * log(C)
+```
+
+The exponent becomes a simple multiplier. `long double` + `logl()` keeps more
+precision than `double`.
+
+**Watch out:** only the strict `>` case prints `YES` — equal values print `NO`.
+This is a floating-point comparison, not exact arithmetic; contest data accepts
+it, but it is a trick, not a guarantee.
+
+---
+
 # Quick Revision
 
 ```text
@@ -386,6 +431,8 @@ if-chain on the char    operator → branch            (O, V, W)
 ordered if-chain        origin → axes → quadrants    (Q)
 long long               when a * b can reach 10^18   (C, D, G)
 fixed << setprecision   exact decimal places         (E)
+max(l1,l2), min(r1,r2)  intersection of intervals    (X)
+B*logl(A) > D*logl(C)   compare huge powers          (Z)
 ```
 
 **Common mistakes to avoid:**
@@ -395,6 +442,8 @@ fixed << setprecision   exact decimal places         (E)
 - Sorting the only copy of an array when the original order is still needed
 - Assuming `/ 1000` finds "the first digit" of numbers of any length
 - Forgetting that `cout` prints floats with only ~6 significant digits by default
+- Writing `left < right` for interval intersection and losing the single-point case
+- Trying to compute `A^B` with B up to 10^12 instead of comparing logarithms
 
 ---
 
