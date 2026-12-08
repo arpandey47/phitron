@@ -96,7 +96,7 @@ gcc -Wall -Wextra -o main main.c
 | [Module 11.5](<C/Module-11.5(Extra-Practice)/readme.md>) | Frequency Array and String Compare | ✓ |
 | [Module 14.5](<C/Module-14.5(extraPractice)/>) | Shape problems (P. Shape1, T. Shape2) | code only |
 | [Pattern-Printing](Pattern-Printing/readme.md) | 11 nested-loop patterns — square to diamond | ✓ |
-| [NewComers CP Sheet](NewComers-CP-Sheet/readme.md) | 22 beginner problems (A–W): I/O, data types, conditions, chars, first sorts | ✓ |
+| [NewComers CP Sheet](NewComers-CP-Sheet/readme.md) | 40 beginner problems across Sheet #1 (data types, conditions) and Sheet #2 (loops, patterns, primes) | ✓ |
 
 ### Assignments, Exams and Weekly Practice
 

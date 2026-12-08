@@ -1,0 +1,54 @@
+# NewComers CP Sheet — Index
+
+My solutions to the **ICPC Assiut University Community "Newcomers Training"**
+sheets. One folder per sheet, one `.cpp` file per problem.
+
+Every file follows the same layout:
+
+```text
+header block    what the file is + how to compile/run it
+statement block what the problem asks (problem, input, output, example)
+solution block  my submitted code, kept commented out
+```
+
+The code stays commented out so that a single file can be read as a note; to
+run a problem, uncomment its last block (keep the others wrapped) and compile.
+
+## Folders
+
+| Folder | Sheet | Solved |
+| ------ | ----- | ------ |
+| [`data-type_and_Conditions/`](data-type_and_Conditions/) | Sheet #1 — Data type & Conditions | 24: `A`–`R`, `T`–`W`, `X`, `Z` |
+| [`loops/`](loops/) | Sheet #2 — Loops | 16: `A`, `D`, `F`, `H`, `J`, `K`, `M`, `N`, `O`, `P`, `R`, `S`, `T`, `V`, `W`, `Y` |
+
+Each folder has its own `readme.md` with the problem table, the idea behind each
+solution, a quick-revision cheatsheet and the mistakes worth remembering.
+
+## Run one problem
+
+```bash
+cd loops
+g++ -std=c++17 -Wall -Wextra -pedantic O_Pyramid.cpp -o run
+./run
+```
+
+All solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
+(warning-free) and checked against the samples shown in their statement blocks.
+
+## Notes
+
+- Problem files are named `<letter>_<title>.cpp` — the letter matches the sheet.
+- `data-type_and_Conditions/input.txt` and `output.txt` record the sample I/O of
+  problem A; they are not used by the other problems.
+- `.cph/` and `.vscode/` hold local editor state (competitive-programming
+  helper and debugger config) and are not part of the notes.
+- Both sheets are ongoing: unsolved problems are simply not in the folder yet.
+
+## Progress
+
+```text
+Sheet #1  data types, conditions, formatting, sorting one array,
+          interval intersection, comparing powers   24 problems
+Sheet #2  for/while loops, patterns, digits, primes,
+          divisors, Fibonacci                       16 problems
+```
