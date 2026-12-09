@@ -20,6 +20,7 @@ run a problem, uncomment its last block (keep the others wrapped) and compile.
 | ------ | ----- | ------ |
 | [`data-type_and_Conditions/`](data-type_and_Conditions/) | Sheet #1 — Data type & Conditions | 24: `A`–`R`, `T`–`W`, `X`, `Z` |
 | [`loops/`](loops/) | Sheet #2 — Loops | 16: `A`, `D`, `F`, `H`, `J`, `K`, `M`, `N`, `O`, `P`, `R`, `S`, `T`, `V`, `W`, `Y` |
+| [`arrays/`](arrays/) | Sheet #3 — Arrays | 18: `A`–`K`, `M`, `N`, `O`, `P`, `S`, `T`, `W` |
 
 Each folder has its own `readme.md` with the problem table, the idea behind each
 solution, a quick-revision cheatsheet and the mistakes worth remembering.
@@ -27,8 +28,8 @@ solution, a quick-revision cheatsheet and the mistakes worth remembering.
 ## Run one problem
 
 ```bash
-cd loops
-g++ -std=c++17 -Wall -Wextra -pedantic O_Pyramid.cpp -o run
+cd arrays
+g++ -std=c++17 -Wall -Wextra -pedantic A_Summation.cpp -o run
 ./run
 ```
 
@@ -42,7 +43,7 @@ All solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
   problem A; they are not used by the other problems.
 - `.cph/` and `.vscode/` hold local editor state (competitive-programming
   helper and debugger config) and are not part of the notes.
-- Both sheets are ongoing: unsolved problems are simply not in the folder yet.
+- The sheets are ongoing: unsolved problems are simply not in the folder yet.
 
 ## Progress
 
@@ -51,4 +52,6 @@ Sheet #1  data types, conditions, formatting, sorting one array,
           interval intersection, comparing powers   24 problems
 Sheet #2  for/while loops, patterns, digits, primes,
           divisors, Fibonacci                       16 problems
+Sheet #3  arrays, search, two pointers, frequency,
+          matrices, Fibonacci on arrays             18 problems
 ```
