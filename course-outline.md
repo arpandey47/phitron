@@ -162,7 +162,7 @@ notes, so there is nothing to link.
 | ------ | ---------- |
 | [Pattern-Printing](Pattern-Printing/) | 11 nested-loop patterns — extra practice around Module 13 |
 | [extraContest](C/extraContest/) | "Multiply Them!" — a contest problem outside the schedule |
-| [NewComers-CP-Sheet](NewComers-CP-Sheet/) | 69 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices) and #4 (strings) |
+| [NewComers-CP-Sheet](NewComers-CP-Sheet/) | 78 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) |
 | [Notes.excalidraw](Notes.excalidraw) | my handwritten diagram notes |
 
 ---

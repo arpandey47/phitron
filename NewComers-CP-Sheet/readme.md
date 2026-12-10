@@ -22,6 +22,7 @@ run a problem, uncomment its last block (keep the others wrapped) and compile.
 | [`loops/`](loops/) | Sheet #2 — Loops | 16: `A`, `D`, `F`, `H`, `J`, `K`, `M`, `N`, `O`, `P`, `R`, `S`, `T`, `V`, `W`, `Y` |
 | [`arrays/`](arrays/) | Sheet #3 — Arrays | 18: `A`–`K`, `M`, `N`, `O`, `P`, `S`, `T`, `W` |
 | [`strings/`](strings/) | Sheet #4 — Strings | 11: `C`, `D`, `E`, `F`, `G`, `I`, `K`, `M`, `O`, `U`, `V` |
+| [`function/`](function/) | Sheet #5 — Functions | 9: `A`, `B`, `D`, `E`, `G`, `J`, `L`, `M`, `N` |
 
 Each folder has its own `readme.md` with the problem table, the idea behind each
 solution, a quick-revision cheatsheet and the mistakes worth remembering.
@@ -57,6 +58,8 @@ Sheet #3  arrays, search, two pointers, frequency,
           matrices, Fibonacci on arrays             18 problems
 Sheet #4  strings, lexicographical compare, case work,
           subsequences, counting sort               11 problems
+Sheet #5  functions: value in/out, void vs return, pointer
+          array parameters, pass by value            9 problems
                                                      -----------
-                                                     69 problems
+                                                     78 problems
 ```
