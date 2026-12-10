@@ -83,6 +83,7 @@ gcc -Wall -Wextra -o main main.c
 | [C++ Module 3.5](c++/Module-3.5/readme.md) | Week 01 Practice Day 02 — comparison, mathematical expression, palindrome array, smallest pair, selection sort | ✓ | — |
 | [C++ Module 5](c++/Module-5/readme.md) | String Class — structure, capacity/modifier methods, iterators, `getline()` + `cin.ignore()`, `stringstream` word splitting | ✓ | ✓ |
 | [C++ Module 6](c++/Module-6/readme.md) | More about Class and String — string constructors, `sort()`, range-based `for`, `reverse()`, word-reversal problem, member functions, copying dynamic objects | ✓ | ✓ |
+| [C++ Module 6.5](c++/Module-6.5/readme.md) | Extra Practice — strings: case-insensitive letter counting, palindrome check, substring replacement, digit sums, balloon counting | ✓ | — |
 | [C++ Module 7](c++/Module-7/readme.md) | Array of Objects — read and print `arr[i].member`, running min/max with a sentinel, sorting with a custom `cmp` | ✓ | — |
 | [C++ Module 7.5](c++/Module-7.5/readme.md) | Extra Practice — even/odd counting, solving with a function, class + two-key comparison sort | ✓ | — |
 | [C++ Mid-Exam](c++/Mid-Exam/readme.md) | 5-problem contest set: sort twice, `sort_it()` returning a heap array, frequency sort with EOF input, best-student class, three-sum | ✓ | — |
@@ -151,13 +152,14 @@ At the end of each note you will find:
 | C++ track — Module 3.5 (week 01 practice day 02) | ✅ done |
 | C++ track — Module 5 (string class) | ✅ done |
 | C++ track — Module 6 (more about class and string) | ✅ done |
+| C++ track — Module 6.5 (week 01 practice day 01, strings) | ✅ done |
 | C++ track — Module 7 (array of objects) | ✅ done |
 | C++ track — Module 7.5 (extra practice: class, function, array) | ✅ done |
 | C++ track — Final Exam (Module 08) | ✅ done |
 | NewComers CP Sheet (78 beginner problems, sheets #1–#5) | ✅ done |
 
-**Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5
-and 7.5, the Mid-Exam and the Final Exam are all formatted, and the official schedule
+**Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5,
+6.5 and 7.5, the Mid-Exam and the Final Exam are all formatted, and the official schedule
 finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 78 beginner
 problems across sheets #1–#5 (data types & conditions, loops, arrays, strings,
 functions). Next: revision passes and whatever comes after the course, per `Plan.md`.
