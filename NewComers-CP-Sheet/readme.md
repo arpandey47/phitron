@@ -19,7 +19,7 @@ run a problem, uncomment its last block (keep the others wrapped) and compile.
 | Folder | Sheet | Solved |
 | ------ | ----- | ------ |
 | [`data-type_and_Conditions/`](data-type_and_Conditions/) | Sheet #1 — Data type & Conditions | 24: `A`–`R`, `T`–`W`, `X`, `Z` |
-| [`loops/`](loops/) | Sheet #2 — Loops | 16: `A`, `D`, `F`, `H`, `J`, `K`, `M`, `N`, `O`, `P`, `R`, `S`, `T`, `V`, `W`, `Y` |
+| [`loops/`](loops/) | Sheet #2 — Loops | 22: `A`, `D`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`, `P`, `R`, `S`, `T`, `U`, `V`, `W`, `X`, `Y`, `Z` |
 | [`arrays/`](arrays/) | Sheet #3 — Arrays | 18: `A`–`K`, `M`, `N`, `O`, `P`, `S`, `T`, `W` |
 | [`strings/`](strings/) | Sheet #4 — Strings | 11: `C`, `D`, `E`, `F`, `G`, `I`, `K`, `M`, `O`, `U`, `V` |
 | [`function/`](function/) | Sheet #5 — Functions | 9: `A`, `B`, `D`, `E`, `G`, `J`, `L`, `M`, `N` |
@@ -45,6 +45,9 @@ All solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
   problem A; they are not used by the other problems.
 - `.cph/` and `.vscode/` hold local editor state (competitive-programming
   helper and debugger config) and are not part of the notes.
+- `Greater_Average.cpp` in this root is **not** part of the sheet — it is a
+  CodeChef beginner problem (`AVGPROBLEM`), kept here while working through the
+  CodeChef 500–1000 difficulty course.
 - The sheets are ongoing: unsolved problems are simply not in the folder yet.
 
 ## Progress
@@ -53,7 +56,7 @@ All solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
 Sheet #1  data types, conditions, formatting, sorting one array,
           interval intersection, comparing powers   24 problems
 Sheet #2  for/while loops, patterns, digits, primes,
-          divisors, Fibonacci                       16 problems
+          divisors, factorials, GCD, Fibonacci      22 problems
 Sheet #3  arrays, search, two pointers, frequency,
           matrices, Fibonacci on arrays             18 problems
 Sheet #4  strings, lexicographical compare, case work,
@@ -61,5 +64,5 @@ Sheet #4  strings, lexicographical compare, case work,
 Sheet #5  functions: value in/out, void vs return, pointer
           array parameters, pass by value            9 problems
                                                      -----------
-                                                     78 problems
+                                                     84 problems
 ```

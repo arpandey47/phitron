@@ -97,7 +97,7 @@ gcc -Wall -Wextra -o main main.c
 | [Module 11.5](<C/Module-11.5(Extra-Practice)/readme.md>) | Frequency Array and String Compare | ✓ |
 | [Module 14.5](<C/Module-14.5(extraPractice)/>) | Shape problems (P. Shape1, T. Shape2) | code only |
 | [Pattern-Printing](Pattern-Printing/readme.md) | 11 nested-loop patterns — square to diamond | ✓ |
-| [NewComers CP Sheet](NewComers-CP-Sheet/readme.md) | 78 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) | ✓ |
+| [NewComers CP Sheet](NewComers-CP-Sheet/readme.md) | 84 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) | ✓ |
 
 ### Assignments, Exams and Weekly Practice
 
@@ -156,11 +156,11 @@ At the end of each note you will find:
 | C++ track — Module 7 (array of objects) | ✅ done |
 | C++ track — Module 7.5 (extra practice: class, function, array) | ✅ done |
 | C++ track — Final Exam (Module 08) | ✅ done |
-| NewComers CP Sheet (78 beginner problems, sheets #1–#5) | ✅ done |
+| NewComers CP Sheet (84 beginner problems, sheets #1–#5) | ✅ done |
 
 **Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5,
 6.5 and 7.5, the Mid-Exam and the Final Exam are all formatted, and the official schedule
-finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 78 beginner
+finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 84 beginner
 problems across sheets #1–#5 (data types & conditions, loops, arrays, strings,
 functions). Next: revision passes and whatever comes after the course, per `Plan.md`.
 
