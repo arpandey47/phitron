@@ -1,14 +1,14 @@
 # NewComers CP Sheet — Loops
 
 This folder holds my solutions for **Sheet #2 (Loops)** of the ICPC Assiut
-University Community "Newcomers Training" sheet. 16 problems solved so far —
-letters `A`, `D`, `F`, `H`, `J`, `K`, `M`, `N`, `O`, `P`, `R`, `S`, `T`, `V`, `W`,
-`Y`.
+University Community "Newcomers Training" sheet. 22 problems solved so far —
+letters `A`, `D`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`, `P`, `R`, `S`,
+`T`, `U`, `V`, `W`, `X`, `Y`, `Z`.
 
 The sheet is the bridge from "read input, print output" to real control flow:
 counted `for` loops, read-until-EOF `while` loops, nested loops for patterns,
-digit extraction, primality testing against `sqrt(N)`, and one sliding window
-(the Fibonacci problem).
+digit extraction, primality testing against `sqrt(N)`, Euclid's GCD, factorials
+and one sliding window (the Fibonacci problem).
 
 One problem per file, named `<letter>_<title>.cpp`. Every file keeps the same
 shape: a header block (what the file is), a statement block (what the problem
@@ -19,7 +19,7 @@ Files:
 
 | File | Purpose |
 | ---- | ------- |
-| `A_…cpp` … `Y_…cpp` | 16 files — one problem each: statement + my solution (block comments) |
+| `A_…cpp` … `Z_…cpp` | 22 files — one problem each: statement + my solution (block comments) |
 | `readme.md` | this index |
 
 How to run one problem — uncomment its code block (keep the other blocks
@@ -33,7 +33,7 @@ g++ -std=c++17 -Wall -Wextra -pedantic O_Pyramid.cpp -o run
 There is no `input.txt` in this folder — type the sample input yourself, or
 create your own file and use `./run < my_input.txt`.
 
-All 16 solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
+All 22 solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
 (warning-free) and run against the examples below — every output matches.
 
 ---
@@ -45,19 +45,25 @@ All 16 solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
 | 1 | A. 1 to N | counted `for` loop, `i = 1 … n` |
 | 2 | D. Fixed Password | `while (cin >> x)`, early `return 0` |
 | 3 | F. Multiplication table | fixed loop bound (1–12), formatted line |
-| 4 | H. One Prime | trial division up to `i * i <= n` |
-| 5 | J. Primes from 1 to n | primality test inside a loop |
-| 6 | K. Divisors | `n % i == 0`, output already sorted |
-| 7 | M. Lucky Numbers | digit extraction `% 10`, `/ 10`, flag |
-| 8 | N. Numbers Histogram | read one value, repeat a `char` |
-| 9 | O. Pyramid | nested loop, growing star count |
-| 10 | P. Shape1 | nested loop, shrinking star count |
-| 11 | R. Sequence of Numbers and Sum | `min`/`max` to normalise, running sum |
-| 12 | S. Sum of Consecutive Odd Numbers | range sum with endpoint exclusion |
-| 13 | T. Shape2 | pyramid: `space` down, `star` up by 2 |
-| 14 | V. PUM | running counter, `curr += 4` |
-| 15 | W. Shape3 | diamond = pyramid + mirrored pyramid |
-| 16 | Y. Easy Fibonacci | sliding window of the last two values |
+| 4 | G. Factorial | factorial, `long long` running product |
+| 5 | H. One Prime | trial division up to `i * i <= n` |
+| 6 | I. Palindrome | `reverse` + `stoi` drops leading zeroes |
+| 7 | J. Primes from 1 to n | primality test inside a loop |
+| 8 | K. Divisors | `n % i == 0`, output already sorted |
+| 9 | L. GCD | Euclid's algorithm, `(a, b) -> (b, a % b)` |
+| 10 | M. Lucky Numbers | digit extraction `% 10`, `/ 10`, flag |
+| 11 | N. Numbers Histogram | read one value, repeat a `char` |
+| 12 | O. Pyramid | nested loop, growing star count |
+| 13 | P. Shape1 | nested loop, shrinking star count |
+| 14 | R. Sequence of Numbers and Sum | `min`/`max` to normalise, running sum |
+| 15 | S. Sum of Consecutive Odd Numbers | range sum with endpoint exclusion |
+| 16 | T. Shape2 | pyramid: `space` down, `star` up by 2 |
+| 17 | U. Some Sums | digit sum per number, range filter |
+| 18 | V. PUM | running counter, `curr += 4` |
+| 19 | W. Shape3 | diamond = pyramid + mirrored pyramid |
+| 20 | X. Convert To Decimal 2 | count 1-bits, build `2^ones - 1` |
+| 21 | Y. Easy Fibonacci | sliding window of the last two values |
+| 22 | Z. Three Numbers | two loops + forced `z`, `O(K²)` |
 
 ---
 
@@ -103,7 +109,21 @@ the numbers after `1999`.
 
 ---
 
-# 4. H. One Prime
+# 4. G. Factorial
+
+**Problem:** print `N!` for each of `T` numbers.
+
+**Example:** `5` → `120`; `3` → `6`.
+
+**Idea:** `fact = 1`, then multiply by `1 … n`. The loop never runs for `n = 0`,
+which is why `0!` correctly stays `1`.
+
+**Watch out:** `20! ≈ 2.4 × 10¹⁸` needs `long long`, and `fact` must be
+re-initialised **inside** the test-case loop.
+
+---
+
+# 5. H. One Prime
 
 **Problem:** print `YES` if `X` is prime, `NO` otherwise.
 
@@ -118,7 +138,24 @@ because for `X = 1` the loop body never runs and the flag would stay `true`.
 
 ---
 
-# 5. J. Primes from 1 to n
+# 6. I. Palindrome
+
+**Problem:** print `N` reversed without leading zeroes, then `YES`/`NO` for
+palindrome.
+
+**Example:** `12121` → `12121`, `YES`; `160` → `61`, `NO`.
+
+**Idea:** `reverse()` a copy of the string, print `stoi(rev)` (which drops the
+leading zeroes), and compare `s == rev` for the palindrome test.
+
+**Watch out:** `stoi` is what removes the zeroes — printing `rev` directly gives
+`061`. A number ending in `0` can never be a palindrome, so the string compare
+stays correct. This is the **number** version (Sheet #2), not the string version
+(Sheet #4).
+
+---
+
+# 7. J. Primes from 1 to n
 
 **Problem:** print every prime `≤ N`, space-separated.
 
@@ -132,7 +169,7 @@ fine here. At `N = 10⁶` the double loop is too slow and a sieve is needed.
 
 ---
 
-# 6. K. Divisors
+# 8. K. Divisors
 
 **Problem:** print all divisors of `N` in ascending order, one per line.
 
@@ -146,7 +183,22 @@ divisors come out already sorted.
 
 ---
 
-# 7. M. Lucky Numbers
+# 9. L. GCD
+
+**Problem:** print `gcd(A, B)`.
+
+**Example:** `12 8` → `4`; `3 7` → `1`; `5 10` → `5`.
+
+**Idea:** Euclid — replace `(a, b)` with `(b, a % b)` until `b == 0`; the answer
+is the last `a`.
+
+**Watch out:** the remainder always shrinks, so it runs in `O(log min(A, B))`.
+Testing divisors from `min(A, B)` downwards also works at `10³`, but Euclid is
+the version to remember.
+
+---
+
+# 10. M. Lucky Numbers
 
 **Problem:** print every number in `[A, B]` whose digits are only `4` and `7`;
 print `-1` if there are none.
@@ -162,7 +214,7 @@ job of `flag`, not of the digit loop.
 
 ---
 
-# 8. N. Numbers Histogram
+# 11. N. Numbers Histogram
 
 **Problem:** given a symbol `S`, a count `N`, and `N` numbers, print `S` repeated
 `Xi` times for each `Xi`, one line each.
@@ -193,7 +245,7 @@ no array is needed. `while (n--)` repeats exactly `n` times.
 
 ---
 
-# 9. O. Pyramid
+# 12. O. Pyramid
 
 **Problem:** print a left-angled triangle of `N` rows: row `i` has `i` stars.
 
@@ -213,7 +265,7 @@ newline.
 
 ---
 
-# 10. P. Shape1
+# 13. P. Shape1
 
 **Problem:** the same triangle upside down — the first row has `N` stars.
 
@@ -234,7 +286,7 @@ Equivalently, the row `i` has `n - i + 1` stars.
 
 ---
 
-# 11. R. Sequence of Numbers and Sum
+# 14. R. Sequence of Numbers and Sum
 
 **Problem:** for each line `N M`, print all numbers from the smaller to the
 larger, then ` sum =` and the total. Stop when either value is `<= 0`.
@@ -249,7 +301,7 @@ between test cases is a classic bug. The `sum =14` format has no space after
 
 ---
 
-# 12. S. Sum of Consecutive Odd Numbers
+# 15. S. Sum of Consecutive Odd Numbers
 
 **Problem:** `T` test cases; for each `X Y`, print the sum of the odd numbers
 strictly between them.
@@ -264,7 +316,7 @@ extra `if`.
 
 ---
 
-# 13. T. Shape2
+# 16. T. Shape2
 
 **Problem:** print a centred pyramid of `N` rows.
 
@@ -285,7 +337,21 @@ triangle from problem O into a pyramid.
 
 ---
 
-# 14. V. PUM
+# 17. U. Some Sums
+
+**Problem:** sum the numbers `1 … N` whose digit sum lies in `[A, B]`.
+
+**Example:** `20 2 5` → `84` (2, 3, 4, 5, 11, 12, 13, 14, 20).
+
+**Idea:** for each `i`, copy it into `temp`, peel the digits (`% 10`, `/ 10`) to
+build `digit_sum`, and add `i` when `A <= digit_sum <= B`.
+
+**Watch out:** `temp` must be the copy — `i` itself is the value being summed —
+and `digit_sum` must reset for every number.
+
+---
+
+# 18. V. PUM
 
 **Problem:** print `N` lines: three increasing numbers, then `PUM`, skipping one
 number each time.
@@ -306,7 +372,7 @@ times.
 
 ---
 
-# 15. W. Shape3
+# 19. W. Shape3
 
 **Problem:** print a diamond of `2N` rows — a pyramid, then its mirror image.
 
@@ -332,7 +398,22 @@ are reset to the widest row and then shrink. The two middle rows are identical.
 
 ---
 
-# 16. Y. Easy Fibonacci
+# 20. X. Convert To Decimal 2
+
+**Problem:** count the 1-bits in `N`, then print a binary number of that many
+1-bits as a decimal.
+
+**Example:** `10` (`1010`, two 1s → `11`₂ = `3`) → `3`; `7` → `7`; `8` → `1`.
+
+**Idea:** loop 1 counts the 1s while halving `n`; loop 2 builds `2^ones − 1` with
+`ans = ans * 2 + 1`.
+
+**Watch out:** the count never exceeds 31, so `long long` is safe. Once the manual
+count is clear, `__builtin_popcount(n)` does step 1 in one call.
+
+---
+
+# 21. Y. Easy Fibonacci
 
 **Problem:** print the first `N` Fibonacci numbers, `fib(1) = 0`,
 `fib(2) = 1`.
@@ -345,6 +426,22 @@ window: `next = a + b; a = b; b = next;`. `O(N)` time, `O(1)` memory.
 **Watch out:** `next` must be computed **before** `a` and `b` are overwritten.
 Recursive `fib(n)` recomputes values exponentially — this loop is the fix. The
 ternary prints a space between numbers and a newline only at the end.
+
+---
+
+# 22. Z. Three Numbers
+
+**Problem:** count triples `(X, Y, Z)` with `0 ≤ X, Y, Z ≤ K` and
+`X + Y + Z = S`.
+
+**Example:** `2 1` → `3` (`0 0 1`, `0 1 0`, `1 0 0`); `9 4` → `15`.
+
+**Idea:** loop over `x` and `y`, compute `z = S - x - y`, and count it when
+`0 <= z <= K` — no third loop.
+
+**Watch out:** three nested loops are `2.7 × 10¹⁰` steps at `K = 3000` and time
+out; the formula for `z` makes it `O(K²)`. The `z` range check is the entire
+filter.
 
 ---
 
@@ -363,6 +460,12 @@ space--, star += 2            pyramid; reverse both for diamond  (T, W)
 min + 1 … max - 1             range with endpoints excluded      (S)
 curr += 4                     counter independent of row index   (V)
 a = b; b = a + b (via next)   Fibonacci with two variables       (Y)
+fact *= i                     factorial (needs long long)        (G)
+reverse + stoi                reverse a number, drop leading 0   (I)
+(a, b) -> (b, a % b)          Euclid's GCD                       (L)
+n % 10, n / 10                digit sum, then range filter       (U)
+ans = ans * 2 + 1             build 2^ones - 1                   (X)
+z = S - x - y                 two loops instead of three         (Z)
 ```
 
 **Common mistakes to avoid:**
@@ -372,6 +475,10 @@ a = b; b = a + b (via next)   Fibonacci with two variables       (Y)
 - Writing the divisor loop bound as `i <= n / 2` or `i < n` and missing `n` itself
 - Updating `a` and `b` before computing `next` in Fibonacci
 - Printing trailing spaces in pattern problems (allowed by the judge, but messy)
+- Forgetting to reset the running product/sum inside the test-case loop
+- Printing a reversed string directly and getting leading zeroes (`061`)
+- Writing three nested loops when the sum forces one of the variables
+- Mismatched output case (`No` instead of `NO`) — an instant Wrong Answer
 
 ---
 
@@ -399,6 +506,20 @@ which is the part that matters.
 
 `P_Shape_1.cpp` had a line of stray spaces inside the inner loop; it is removed.
 No logic changed in any solution.
+
+### 5. G, I, L, U, X, Z arrived as loose files
+
+These six later loop solutions were sitting in the sheet root with `//`-comment
+statements, and L, U and X had badly wrapped statement text (huge indents from
+copy-paste). They are now inside `loops/` in the normal statement-block form.
+Z had no saved sample in `.cph/`, so its two examples were checked by hand.
+
+### 6. A duplicate W was deleted
+
+A second `W_Mathematical_Expression.cpp` (Sheet #1, a simpler "compute then
+compare" version) was lying in the sheet root. Sheet #1 W is already solved and
+documented in `data-type_and_Conditions/`, so the duplicate was removed instead
+of adding a second file for the same problem.
 
 ---
 
