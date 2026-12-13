@@ -38,6 +38,9 @@ gcc -Wall -Wextra -o main main.c
 ├── c++/                    ← C++ for DSA track
 │   ├── Module-1 … 3        ← basic C++, dynamic memory, class & object
 │   └── Mid-Exam            ← C++ mid-term solutions
+├── Data-Structure (Basic)/ ← Data Structure (Basic) track
+│   ├── Module-1            ← time and space complexity
+│   └── Module-2 …          ← placeholder folders for upcoming modules
 ├── test-Contest/           ← practice contest problem set
 ├── Pattern-Printing/       ← 11 nested-loop patterns (index below)
 ├── Plan.md                 ← my 52-week study plan
@@ -88,6 +91,12 @@ gcc -Wall -Wextra -o main main.c
 | [C++ Module 7.5](c++/Module-7.5/readme.md) | Extra Practice — even/odd counting, solving with a function, class + two-key comparison sort | ✓ | — |
 | [C++ Mid-Exam](c++/Mid-Exam/readme.md) | 5-problem contest set: sort twice, `sort_it()` returning a heap array, frequency sort with EOF input, best-student class, three-sum | ✓ | — |
 | [C++ Final-Exam](c++/Final-Exam/readme.md) | 5-problem contest set: replace X with `#`, word search, reverse sections, two multi-key sorts | ✓ | — |
+
+### Data Structure (Basic) Track
+
+| Module | Topic | Notes | Quiz |
+| ------ | ----- | ----- | ---- |
+| [DS Module 1](<Data-Structure (Basic)/Module-1/readme.md>) | Time and Space Complexity — Big O / Ω / Θ notation, common classes O(1) → O(N!), operations-per-second estimates, space vs auxiliary space | ✓ | — |
 
 ### Extra Practice Sets
 
@@ -156,13 +165,16 @@ At the end of each note you will find:
 | C++ track — Module 7 (array of objects) | ✅ done |
 | C++ track — Module 7.5 (extra practice: class, function, array) | ✅ done |
 | C++ track — Final Exam (Module 08) | ✅ done |
+| Data Structure (Basic) — Module 1 (time and space complexity) | ✅ done |
 | NewComers CP Sheet (84 beginner problems, sheets #1–#5) | ✅ done |
 
 **Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5,
 6.5 and 7.5, the Mid-Exam and the Final Exam are all formatted, and the official schedule
 finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 84 beginner
 problems across sheets #1–#5 (data types & conditions, loops, arrays, strings,
-functions). Next: revision passes and whatever comes after the course, per `Plan.md`.
+functions). The new **Data Structure (Basic)** track started on Dec 12 with Module 1
+(time and space complexity); Modules 02–08 run through Dec 25, and the sessions yet to
+come are listed in [course-outline.md](course-outline.md).
 
 ---
 
