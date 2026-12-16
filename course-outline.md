@@ -139,7 +139,7 @@ Week 1 classes start at 10:00 pm; from Week 2 they move to 8:00 pm.
 | ----------- | --------------- | --------------------------- | ---------------------------------------------------------------------- |
 | Sat, Dec 12 | Module 01       | Time and Space Complexity   | [Data-Structure (Basic)/Module-1](<Data-Structure (Basic)/Module-1/>) ✅ |
 | Sun, Dec 13 | —               | No Module                   | —                                                                      |
-| Mon, Dec 14 | Module 02       | STL Vector + Binary Search  | ⬜ no notes yet                                                        |
+| Mon, Dec 14 | Module 02       | STL Vector + Binary Search  | [Data-Structure (Basic)/Module-2](<Data-Structure (Basic)/Module-2/>) ✅ |
 | Tue, Dec 15 | —               | No Module                   | —                                                                      |
 | Wed, Dec 16 | Module 03       | Singly Linked List          | ⬜ no notes yet                                                        |
 | Thu, Dec 17 | Module 04       | Assignment 01               | ⬜ no notes yet                                                        |

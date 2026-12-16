@@ -40,7 +40,8 @@ gcc -Wall -Wextra -o main main.c
 │   └── Mid-Exam            ← C++ mid-term solutions
 ├── Data-Structure (Basic)/ ← Data Structure (Basic) track
 │   ├── Module-1            ← time and space complexity
-│   └── Module-2 …          ← placeholder folders for upcoming modules
+│   ├── Module-2            ← STL vector + binary search
+│   └── Module-3 …          ← placeholder folders for upcoming modules
 ├── test-Contest/           ← practice contest problem set
 ├── Pattern-Printing/       ← 11 nested-loop patterns (index below)
 ├── Plan.md                 ← my 52-week study plan
@@ -97,6 +98,7 @@ gcc -Wall -Wextra -o main main.c
 | Module | Topic | Notes | Quiz |
 | ------ | ----- | ----- | ---- |
 | [DS Module 1](<Data-Structure (Basic)/Module-1/readme.md>) | Time and Space Complexity — Big O / Ω / Θ notation, common classes O(1) → O(N!), operations-per-second estimates, space vs auxiliary space | ✓ | — |
+| [DS Module 2](<Data-Structure (Basic)/Module-2/readme.md>) | STL Vector and Binary Search — vector construction, size/capacity, push_back / insert / erase, iterators, `<algorithm>` helpers, binary search in depth (invariants, lower/upper bound, mistakes) | ✓ | ✓ |
 
 ### Extra Practice Sets
 
@@ -166,6 +168,7 @@ At the end of each note you will find:
 | C++ track — Module 7.5 (extra practice: class, function, array) | ✅ done |
 | C++ track — Final Exam (Module 08) | ✅ done |
 | Data Structure (Basic) — Module 1 (time and space complexity) | ✅ done |
+| Data Structure (Basic) — Module 2 (STL vector + binary search) | ✅ done |
 | NewComers CP Sheet (84 beginner problems, sheets #1–#5) | ✅ done |
 
 **Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5,
@@ -173,7 +176,8 @@ At the end of each note you will find:
 finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 84 beginner
 problems across sheets #1–#5 (data types & conditions, loops, arrays, strings,
 functions). The new **Data Structure (Basic)** track started on Dec 12 with Module 1
-(time and space complexity); Modules 02–08 run through Dec 25, and the sessions yet to
+(time and space complexity), followed by Module 2 (STL vector + binary search) on
+Dec 14; Modules 03–08 run through Dec 25, and the sessions yet to
 come are listed in [course-outline.md](course-outline.md).
 
 ---
