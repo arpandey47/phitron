@@ -41,7 +41,8 @@ gcc -Wall -Wextra -o main main.c
 ├── Data-Structure (Basic)/ ← Data Structure (Basic) track
 │   ├── Module-1            ← time and space complexity
 │   ├── Module-2            ← STL vector + binary search
-│   └── Module-3 …          ← placeholder folders for upcoming modules
+│   ├── Module-3            ← singly linked list
+│   └── Module-4 …          ← placeholder folders for upcoming modules
 ├── test-Contest/           ← practice contest problem set
 ├── Pattern-Printing/       ← 11 nested-loop patterns (index below)
 ├── Plan.md                 ← my 52-week study plan
@@ -99,6 +100,7 @@ gcc -Wall -Wextra -o main main.c
 | ------ | ----- | ----- | ---- |
 | [DS Module 1](<Data-Structure (Basic)/Module-1/readme.md>) | Time and Space Complexity — Big O / Ω / Θ notation, common classes O(1) → O(N!), operations-per-second estimates, space vs auxiliary space | ✓ | — |
 | [DS Module 2](<Data-Structure (Basic)/Module-2/readme.md>) | STL Vector and Binary Search — vector construction, size/capacity, push_back / insert / erase, iterators, `<algorithm>` helpers, binary search in depth (invariants, lower/upper bound, mistakes) | ✓ | ✓ |
+| [DS Module 3](<Data-Structure (Basic)/Module-3/readme.md>) | Singly Linked List — array limitations, node anatomy (data/next, head/tail/NULL), `Node` class with constructor, `new` on the heap, `->` traversal, complexity and trade-offs | ✓ | ✓ |
 
 ### Extra Practice Sets
 
@@ -169,6 +171,7 @@ At the end of each note you will find:
 | C++ track — Final Exam (Module 08) | ✅ done |
 | Data Structure (Basic) — Module 1 (time and space complexity) | ✅ done |
 | Data Structure (Basic) — Module 2 (STL vector + binary search) | ✅ done |
+| Data Structure (Basic) — Module 3 (singly linked list) | ✅ done |
 | NewComers CP Sheet (84 beginner problems, sheets #1–#5) | ✅ done |
 
 **Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5,
@@ -176,9 +179,10 @@ At the end of each note you will find:
 finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 84 beginner
 problems across sheets #1–#5 (data types & conditions, loops, arrays, strings,
 functions). The new **Data Structure (Basic)** track started on Dec 12 with Module 1
-(time and space complexity), followed by Module 2 (STL vector + binary search) on
-Dec 14; Modules 03–08 run through Dec 25, and the sessions yet to
-come are listed in [course-outline.md](course-outline.md).
+(time and space complexity), then Module 2 (STL vector + binary search) on
+Dec 14 and Module 3 (singly linked list) on Dec 16; Modules 04–08 run
+through Dec 25, and the sessions yet to come are listed in
+[course-outline.md](course-outline.md).
 
 ---
 
