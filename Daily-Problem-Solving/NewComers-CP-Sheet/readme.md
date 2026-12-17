@@ -45,9 +45,10 @@ All solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
   problem A; they are not used by the other problems.
 - `.cph/` and `.vscode/` hold local editor state (competitive-programming
   helper and debugger config) and are not part of the notes.
-- `Greater_Average.cpp` lives one level up in `../Greater_Average.cpp` — it
-  is **not** part of the sheet: a CodeChef beginner problem (`AVGPROBLEM`)
-  kept with the other CodeChef practice problems in `Daily-Problem-Solving/`.
+- `Greater_Average.cpp` lives in the sibling CodeChef folder
+  (`../CodeChef/Greater_Average.cpp`) — it is **not** part of the sheet: a
+  CodeChef beginner problem (`AVGPROBLEM`) kept with the other CodeChef
+  practice problems in `Daily-Problem-Solving/CodeChef/`.
 - The sheets are ongoing: unsolved problems are simply not in the folder yet.
 
 ## Progress
@@ -66,3 +67,8 @@ Sheet #5  functions: value in/out, void vs return, pointer
                                                      -----------
                                                      84 problems
 ```
+
+Sheet totals: 26 + 26 + 26 + 26 + 15 = 119 problems. **84 / 119 solved,
+35 remaining** — each folder's readme lists its missing letters in a
+`Progress` line. Daily solving is logged in
+[`../readme.md`](../readme.md) (Daily Log).
