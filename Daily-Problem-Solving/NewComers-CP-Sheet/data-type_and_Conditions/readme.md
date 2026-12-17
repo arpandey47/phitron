@@ -7,6 +7,8 @@ in this folder yet), solved on Dec 6–8. The sheet walks through the absolute
 basics: input/output, data types, conditions, `char` classification, simple math,
 a first taste of sorting, interval intersection, and comparing huge powers.
 
+**Progress:** 24 / 26 solved — remaining: `S`, `Y`.
+
 One problem per file, named `<letter>_<title>.cpp`. Every file keeps the same shape: a
 header block (what the file is), a statement block (what the problem asks), and my
 solution block — **kept commented out**, exactly as I submitted it (`bits/stdc++.h`

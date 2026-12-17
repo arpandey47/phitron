@@ -4,6 +4,9 @@ This folder holds my solutions for **Sheet #4 (Strings)** of the ICPC Assiut
 University Community "Newcomers Training" sheet. 11 problems solved so far —
 letters `C`, `D`, `E`, `F`, `G`, `I`, `K`, `M`, `O`, `U`, `V`.
 
+**Progress:** 11 / 26 solved — remaining: `A`, `B`, `H`, `J`, `L`, `N`, `P`, `Q`,
+`R`, `S`, `T`, `W`, `X`, `Y`, `Z`.
+
 This is the sheet where `char` becomes `std::string`: reading and comparing whole
 words, changing letter case, building a new string letter by letter, two-pointer
 palindrome checks, subsequences, and the first character-frequency array.

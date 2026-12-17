@@ -5,6 +5,8 @@ University Community "Newcomers Training" sheet. 22 problems solved so far —
 letters `A`, `D`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`, `P`, `R`, `S`,
 `T`, `U`, `V`, `W`, `X`, `Y`, `Z`.
 
+**Progress:** 22 / 26 solved — remaining: `B`, `C`, `E`, `Q`.
+
 The sheet is the bridge from "read input, print output" to real control flow:
 counted `for` loops, read-until-EOF `while` loops, nested loops for patterns,
 digit extraction, primality testing against `sqrt(N)`, Euclid's GCD, factorials

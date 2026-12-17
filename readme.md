@@ -110,7 +110,7 @@ gcc -Wall -Wextra -o main main.c
 | [Module 11.5](<C/Module-11.5(Extra-Practice)/readme.md>) | Frequency Array and String Compare | ✓ |
 | [Module 14.5](<C/Module-14.5(extraPractice)/>) | Shape problems (P. Shape1, T. Shape2) | code only |
 | [Pattern-Printing](Pattern-Printing/readme.md) | 11 nested-loop patterns — square to diamond | ✓ |
-| [Daily Problem Solving](Daily-Problem-Solving/readme.md) | 16 CodeChef DIFF800 practice problems (with the NewComers CP Sheet inside the same folder) | ✓ |
+| [Daily Problem Solving](Daily-Problem-Solving/readme.md) | Daily practice index + log: 16 CodeChef DIFF800 problems and the NewComers CP Sheet inside one folder | ✓ |
 | [NewComers CP Sheet](Daily-Problem-Solving/NewComers-CP-Sheet/readme.md) | 84 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) | ✓ |
 
 ### Assignments, Exams and Weekly Practice

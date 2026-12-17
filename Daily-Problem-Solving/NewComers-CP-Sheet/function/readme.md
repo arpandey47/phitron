@@ -4,6 +4,8 @@ This folder holds my solutions for **Sheet #5 (Functions)** of the ICPC Assiut
 University Community "Newcomers Training" sheet. 9 problems solved so far —
 letters `A`, `B`, `D`, `E`, `G`, `J`, `L`, `M`, `N`.
 
+**Progress:** 9 / 15 solved — remaining: `C`, `F`, `H`, `I`, `K`, `O`.
+
 Every problem in this sheet is marked "solve this problem using function", so the
 topic is not the arithmetic — it is **moving the work into a function**: what a
 function takes (parameters), what it gives back (`return`), and what it should

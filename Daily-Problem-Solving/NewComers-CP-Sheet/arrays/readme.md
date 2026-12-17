@@ -4,6 +4,8 @@ This folder holds my solutions for **Sheet #3 (Arrays)** of the ICPC Assiut
 University Community "Newcomers Training" sheet. 18 problems solved so far —
 letters `A`–`K`, `M`, `N`, `O`, `P`, `S`, `T`, `W`.
 
+**Progress:** 18 / 26 solved — remaining: `L`, `Q`, `R`, `U`, `V`, `X`, `Y`, `Z`.
+
 This sheet is the first one where values are **stored** instead of printed the
 moment they are read: arrays, linear search, two-pointer swaps, running
 minimum/maximum, frequency counting, and the first 2D matrices.
