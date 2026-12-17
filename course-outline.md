@@ -195,7 +195,8 @@ there is nothing to link.
 | ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Pattern-Printing](Pattern-Printing/)     | 11 nested-loop patterns — extra practice around Module 13                                                                                           |
 | [extraContest](C/extraContest/)           | "Multiply Them!" — a contest problem outside the schedule                                                                                           |
-| [NewComers-CP-Sheet](NewComers-CP-Sheet/) | 84 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) |
+| [Daily-Problem-Solving](Daily-Problem-Solving/) | 16 CodeChef DIFF800 beginner practice problems, and the NewComers CP Sheet folder |
+| [NewComers-CP-Sheet](Daily-Problem-Solving/NewComers-CP-Sheet/) | 84 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) |
 | [Notes.excalidraw](Notes.excalidraw)      | my handwritten diagram notes                                                                                                                        |
 
 ---

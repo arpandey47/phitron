@@ -45,9 +45,9 @@ All solutions were compiled with `g++ -std=c++17 -Wall -Wextra -pedantic`
   problem A; they are not used by the other problems.
 - `.cph/` and `.vscode/` hold local editor state (competitive-programming
   helper and debugger config) and are not part of the notes.
-- `Greater_Average.cpp` in this root is **not** part of the sheet — it is a
-  CodeChef beginner problem (`AVGPROBLEM`), kept here while working through the
-  CodeChef 500–1000 difficulty course.
+- `Greater_Average.cpp` lives one level up in `../Greater_Average.cpp` — it
+  is **not** part of the sheet: a CodeChef beginner problem (`AVGPROBLEM`)
+  kept with the other CodeChef practice problems in `Daily-Problem-Solving/`.
 - The sheets are ongoing: unsolved problems are simply not in the folder yet.
 
 ## Progress

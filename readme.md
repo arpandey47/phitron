@@ -110,7 +110,8 @@ gcc -Wall -Wextra -o main main.c
 | [Module 11.5](<C/Module-11.5(Extra-Practice)/readme.md>) | Frequency Array and String Compare | ✓ |
 | [Module 14.5](<C/Module-14.5(extraPractice)/>) | Shape problems (P. Shape1, T. Shape2) | code only |
 | [Pattern-Printing](Pattern-Printing/readme.md) | 11 nested-loop patterns — square to diamond | ✓ |
-| [NewComers CP Sheet](NewComers-CP-Sheet/readme.md) | 84 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) | ✓ |
+| [Daily Problem Solving](Daily-Problem-Solving/readme.md) | 16 CodeChef DIFF800 practice problems (with the NewComers CP Sheet inside the same folder) | ✓ |
+| [NewComers CP Sheet](Daily-Problem-Solving/NewComers-CP-Sheet/readme.md) | 84 beginner problems across Sheet #1 (data types, conditions), #2 (loops, patterns, primes), #3 (arrays, matrices), #4 (strings) and #5 (functions) | ✓ |
 
 ### Assignments, Exams and Weekly Practice
 
@@ -172,13 +173,15 @@ At the end of each note you will find:
 | Data Structure (Basic) — Module 1 (time and space complexity) | ✅ done |
 | Data Structure (Basic) — Module 2 (STL vector + binary search) | ✅ done |
 | Data Structure (Basic) — Module 3 (singly linked list) | ✅ done |
+| Daily Problem Solving — 16 CodeChef DIFF800 practice problems | ✅ done |
 | NewComers CP Sheet (84 beginner problems, sheets #1–#5) | ✅ done |
 
 **Current stage:** the C++ for DSA track is complete — Modules 01–07, practice days 3.5,
 6.5 and 7.5, the Mid-Exam and the Final Exam are all formatted, and the official schedule
 finished with Module 08 on Dec 3. I also formatted the NewComers CP Sheet — 84 beginner
 problems across sheets #1–#5 (data types & conditions, loops, arrays, strings,
-functions). The new **Data Structure (Basic)** track started on Dec 12 with Module 1
+functions) — which now lives inside `Daily-Problem-Solving/` along with 16 CodeChef
+DIFF800 practice problems. The new **Data Structure (Basic)** track started on Dec 12 with Module 1
 (time and space complexity), then Module 2 (STL vector + binary search) on
 Dec 14 and Module 3 (singly linked list) on Dec 16; Modules 04–08 run
 through Dec 25, and the sessions yet to come are listed in
