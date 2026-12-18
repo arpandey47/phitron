@@ -142,7 +142,7 @@ Week 1 classes start at 10:00 pm; from Week 2 they move to 8:00 pm.
 | Mon, Dec 14 | Module 02       | STL Vector + Binary Search  | [Data-Structure (Basic)/Module-2](<Data-Structure (Basic)/Module-2/>) ✅ |
 | Tue, Dec 15 | —               | No Module                   | —                                                                      |
 | Wed, Dec 16 | Module 03       | Singly Linked List          | [Data-Structure (Basic)/Module-3](<Data-Structure (Basic)/Module-3/>) ✅ |
-| Thu, Dec 17 | Module 04       | Assignment 01               | ⬜ no notes yet                                                        |
+| Thu, Dec 17 | Module 04       | Assignment 01               | [Data-Structure (Basic)/assaignement-01](<Data-Structure (Basic)/assaignement-01/>) ✅ |
 | Fri, Dec 18 | —               | No Module                   | —                                                                      |
 
 > Assignment 01 note: the exam module releases at 10:00 pm on Dec 17 — the day itself is
