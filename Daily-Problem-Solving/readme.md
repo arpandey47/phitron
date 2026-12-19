@@ -6,7 +6,7 @@ quick-revision cheatsheet, notes on the raw files).
 
 | Folder | What is inside |
 | ------ | -------------- |
-| [`CodeChef/`](CodeChef/readme.md) | 16 CodeChef "500 to 1000 difficulty" (DIFF800) practice problems |
+| [`CodeChef/`](CodeChef/readme.md) | 24 CodeChef "500 to 1000 difficulty" (DIFF800) practice problems |
 | [`NewComers-CP-Sheet/`](NewComers-CP-Sheet/readme.md) | ICPC Assiut "Newcomers Training" sheets #1–#5 — 84 problems (24 + 22 + 18 + 11 + 9) |
 
 Every problem file, in both folders, uses the same three-block layout:
@@ -40,6 +40,7 @@ was formatted and committed; newest at the bottom.
 | Dec 11 | `NewComers-CP-Sheet/loops` | G, I, L, U, X, Z (6) | factorial, GCD, digit sum, binary bits |
 | Dec 16 | `CodeChef` | Greater_Average, CRED_Coins, Chef_in_his_Office, Janmansh_and_Assignments, Mahasena, Minimum_Pizzas, Sale_Season, Subscriptions, Water_Filling (9) | first CodeChef DIFF800 batch |
 | Dec 18 | `CodeChef` | Car_or_Bike, Chef_and_Candies, Chef_and_NextGen, Chefland_Games, Count_the_Notebooks, Expert_Setter, Sugarcane_Juice_Business + full folder format (16 total) | ceiling division, `2*y >= x`, 0/1 rules |
+| Dec 19 | `CodeChef` | Air_Conditioner_Temperature, Is_the_Score_Consistent, Monopoly, Nearest_Exit, Problems_in_your_to_do_list, Reverse_The_Number, Sasta_Shark_Tank, The_Three_Topics (8) | bounds check, digit reverse, valuation compare |
 
 **How to keep this current:** after solving a problem, add its row here (or to
 the batch row for the day), then commit.
