@@ -1,0 +1,7 @@
+Forward: 10 20 30 40 
+Reverse: 40 30 20 10 
+After delete head: 20 30 40 
+After delete pos 1: 20 40 
+After delete tail: 20 
+tail = 20
+Sorted: 5 10 20 30 

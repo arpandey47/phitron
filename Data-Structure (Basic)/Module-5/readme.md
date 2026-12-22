@@ -1,4 +1,4 @@
-# Singly Linked List — Module 4: Linked List Operations
+# Singly Linked List — Module 5: Linked List Operations
 
 ## 1. Introduction
 
