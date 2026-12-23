@@ -1,0 +1,6 @@
+Forward: 10 20 30 40 50 
+Backward: 50 40 30 20 10 
+After inserts: 5 10 20 25 30 40 50 60 
+After inserts (backward): 60 50 40 30 25 20 10 5 
+After deletes: 10 25 30 40 50 
+After deletes (backward): 50 40 30 25 10 

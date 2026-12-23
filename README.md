@@ -44,8 +44,9 @@ gcc -Wall -Wextra -o main main.c
 │   ├── Module-3            ← singly linked list
 │   ├── Module-5            ← singly linked list operations (insert at head/tail/position)
 │   ├── Module-6            ← more linked list operations (input, reverse print, delete, sort)
+│   ├── Module-7            ← doubly linked list (forward/backward traversal, insert/delete at head/tail/position)
 │   ├── assaignement-01     ← assignment 01: arrays + pattern problem set
-│   └── Module-7 …          ← placeholder folders for upcoming modules
+│   └── Module-8 …          ← placeholder folders for upcoming modules
 ├── test-Contest/           ← practice contest problem set
 ├── Pattern-Printing/       ← 11 nested-loop patterns (index below)
 ├── Plan.md                 ← my 52-week study plan
@@ -106,6 +107,7 @@ gcc -Wall -Wextra -o main main.c
 | [DS Module 3](<Data-Structure (Basic)/Module-3/readme.md>) | Singly Linked List — array limitations, node anatomy (data/next, head/tail/NULL), `Node` class with constructor, `new` on the heap, `->` traversal, complexity and trade-offs | ✓ | ✓ |
 | [DS Module 5](<Data-Structure (Basic)/Module-5/readme.md>) | Singly Linked List Operations — pointer reference (`Node *&head`), insert at head/tail/any position, optimized tail insertion with tail pointer, step-by-step execution, complexity, common mistakes | ✓ | ✓ |
 | [DS Module 6](<Data-Structure (Basic)/Module-6/readme.md>) | More Linked List Operations — input via sentinel (-1), reverse printing with recursion, delete at head/any position/tail, selection sort on linked list, full operation complexity table | ✓ | — |
+| [DS Module 7](<Data-Structure (Basic)/Module-7/readme.md>) | Doubly Linked List — node anatomy with `prev`/`next`, forward/backward traversal, insert/delete at head/tail/any position, edge cases (empty/single/invalid index), complexity, advantages/disadvantages, common mistakes | ✓ | ✓ |
 | [DS Assignment 01](<Data-Structure (Basic)/assaignement-01/readme.md>) | Assignment 01 problem set — duplicate detection with `sort`, range `insert` at an index, sorted-check across test cases, `N × N` diagonal pattern | ✓ | — |
 
 ### Extra Practice Sets
@@ -181,6 +183,7 @@ At the end of each note you will find:
 | Data Structure (Basic) — Module 3 (singly linked list) | ✅ done |
 | Data Structure (Basic) — Module 5 (singly linked list operations) | ✅ done |
 | Data Structure (Basic) — Module 6 (more linked list operations) | ✅ done |
+| Data Structure (Basic) — Module 7 (doubly linked list) | ✅ done |
 | Data Structure (Basic) — Assignment 01 (Module 04, arrays + pattern) | ✅ done |
 | Daily Problem Solving — 24 CodeChef DIFF800 practice problems | ✅ done |
 | NewComers CP Sheet (84 beginner problems, sheets #1–#5) | ✅ done |
@@ -193,8 +196,7 @@ functions) — which now lives inside `Daily-Problem-Solving/` along with 24 Cod
 DIFF800 practice problems. The new **Data Structure (Basic)** track started on Dec 12 with Module 1
 (time and space complexity), then Module 2 (STL vector + binary search) on
 Dec 14 and Module 3 (singly linked list) on Dec 16, then Assignment 01
-(Module 04) on Dec 17; Module 5 (singly linked list operations) is done. Module 6 (more linked list operations) is done. Modules 07–08 run
-through Dec 25, and the sessions yet to come are listed in
+(Module 04) on Dec 17; Module 5 (singly linked list operations) is done. Module 6 (more linked list operations) is done. Module 7 (doubly linked list) is done. Module 8 (assignment 02) is scheduled for Dec 24; the sessions yet to come are listed in
 [course-outline.md](course-outline.md).
 
 ---

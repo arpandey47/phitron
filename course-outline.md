@@ -152,11 +152,11 @@ Week 1 classes start at 10:00 pm; from Week 2 they move to 8:00 pm.
 
 | Date        | Official module | Title                             | My work            |
 | ----------- | --------------- | --------------------------------- | ------------------ |
-| Sat, Dec 19 | Module 05       | Singly Linked List Operations     | ⬜ no notes yet    |
+| Sat, Dec 19 | Module 05       | Singly Linked List Operations     | [Data-Structure (Basic)/Module-5](<Data-Structure (Basic)/Module-5/>) ✅ |
 | Sun, Dec 20 | —               | No Module                         | —                  |
-| Mon, Dec 21 | Module 06       | More Operations on Singly Linked List | ⬜ no notes yet |
+| Mon, Dec 21 | Module 06       | More Operations on Singly Linked List | [Data-Structure (Basic)/Module-6](<Data-Structure (Basic)/Module-6/>) ✅ |
 | Tue, Dec 22 | —               | No Module                         | —                  |
-| Wed, Dec 23 | Module 07       | Doubly Linked List                | ⬜ no notes yet    |
+| Wed, Dec 23 | Module 07       | Doubly Linked List                | [Data-Structure (Basic)/Module-7](<Data-Structure (Basic)/Module-7/>) ✅ |
 | Thu, Dec 24 | Module 08       | Assignment 02                     | ⬜ no notes yet    |
 | Fri, Dec 25 | —               | No Module                         | —                  |
 
@@ -212,6 +212,8 @@ practice days 3.5, 6.5 and 7.5, and the Final Exam (08) all have folders. Practi
 produced no separate notes.
 
 **Part 3 — Data Structure (Basic):** started Dec 12 — Module 01 (time and space
-complexity) has notes; Modules 02–08 run through Dec 25 and are not written yet.
+complexity), Module 05 (singly linked list operations), Module 06 (more linked list operations)
+and Module 07 (doubly linked list) have notes/folders. Module 08 (Assignment 02) is scheduled
+for Dec 24.
 
 The index with topics per folder lives in [readme.md](readme.md).
