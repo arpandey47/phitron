@@ -142,25 +142,25 @@ int main()
     }
 
     cout << "Forward: ";
-    print_linked_list(head);       // 10 20 30 40
+    print_linked_list(head); // 10 20 30 40
     cout << "Reverse: ";
-    print_reverse(head);           // 40 30 20 10
+    print_reverse(head); // 40 30 20 10
     cout << endl;
 
     // --- Delete at head ---
     delete_at_head(head);
     cout << "After delete head: ";
-    print_linked_list(head);       // 20 30 40
+    print_linked_list(head); // 20 30 40
 
     // --- Delete at any position (index 1 -> value 30) ---
     delete_at_any_position(head, 1);
     cout << "After delete pos 1: ";
-    print_linked_list(head);       // 20 40
+    print_linked_list(head); // 20 40
 
     // --- Delete at tail ---
     delete_at_tail(head, tail);
     cout << "After delete tail: ";
-    print_linked_list(head);       // 20
+    print_linked_list(head);                // 20
     cout << "tail = " << tail->val << endl; // tail = 20
 
     // --- Rebuild and sort ---
@@ -173,7 +173,7 @@ int main()
     }
     sort_linked_list(head2);
     cout << "Sorted: ";
-    print_linked_list(head2);      // 5 10 20 30
+    print_linked_list(head2); // 5 10 20 30
 
     return 0;
 }
