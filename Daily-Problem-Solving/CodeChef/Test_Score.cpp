@@ -1,0 +1,22 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+      int t;
+      cin >> t;
+      while (t != 0)
+      {
+            int n, x, y;
+            cin >> n >> x >> y;
+            if (y % x == 0 && y <= n * x)
+            {
+                  cout << "YES\n";
+            }
+            else
+            {
+                  cout << "NO\n";
+            }
+            t--;
+      }
+      return 0;
+}
