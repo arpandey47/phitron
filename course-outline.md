@@ -157,7 +157,7 @@ Week 1 classes start at 10:00 pm; from Week 2 they move to 8:00 pm.
 | Mon, Dec 21 | Module 06       | More Operations on Singly Linked List | [Data-Structure (Basic)/Module-6](<Data-Structure (Basic)/Module-6/>) ✅ |
 | Tue, Dec 22 | —               | No Module                         | —                  |
 | Wed, Dec 23 | Module 07       | Doubly Linked List                | [Data-Structure (Basic)/Module-7](<Data-Structure (Basic)/Module-7/>) ✅ |
-| Thu, Dec 24 | Module 08       | Assignment 02                     | ⬜ no notes yet    |
+| Thu, Dec 24 | Module 08       | Assignment 02                     | [Data-Structure (Basic)/assaignement-02](<Data-Structure (Basic)/assaignement-02/>) ✅ |
 | Fri, Dec 25 | —               | No Module                         | —                  |
 
 ## Naming Map — Official Number vs My Folder
@@ -211,9 +211,9 @@ solutions. Four practice days (2.5, 15.5, 18.5, 19.5) have no folder of their ow
 practice days 3.5, 6.5 and 7.5, and the Final Exam (08) all have folders. Practice day 2.5
 produced no separate notes.
 
-**Part 3 — Data Structure (Basic):** started Dec 12 — Module 01 (time and space
-complexity), Module 05 (singly linked list operations), Module 06 (more linked list operations)
-and Module 07 (doubly linked list) have notes/folders. Module 08 (Assignment 02) is scheduled
-for Dec 24.
+**Part 3 — Data Structure (Basic):** complete — Module 01 (time and space
+complexity), Module 05 (singly linked list operations), Module 06 (more linked list operations),
+Module 07 (doubly linked list) and Module 08 (Assignment 02) all have notes/folders. Track
+ran Dec 12 – Dec 25.
 
 The index with topics per folder lives in [readme.md](readme.md).
